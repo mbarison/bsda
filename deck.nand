@@ -1,0 +1,92 @@
+; ============================================================
+; LIBYA 1912: THE COAST AND THE INTERIOR
+; nanDECK script - print both 18-card decks + 1 card back
+; Cards 1-18  : Italian deck (3 copies of each of 6 cards)
+; Cards 19-36 : Senussi deck (3 copies of each of 6 cards)
+; Card 37     : card back (print on the reverse of any card)
+;
+; Usage: paste into nanDECK's editor, then "Build deck".
+; Card size is poker (63x88mm); sheets are A4 portrait.
+; ============================================================
+
+CARDSIZE=6.3,8.8
+PAGE=21,29.7,PORTRAIT,HV
+
+; ---------- labels ----------
+[italian]=1-18
+[senussi]=19-36
+[front]=1-36
+
+; ---------- backgrounds ----------
+RECTANGLE=[front],0,0,6.3,8.8,#FFFFFF
+RECTANGLE=[italian],0,0,6.3,1.7,#1E3A8A
+RECTANGLE=[senussi],0,0,6.3,1.7,#7C2D12
+
+; ---------- faction banner ----------
+FONT=Arial,7,T,#FFFFFF
+TEXT=[italian],"ITALIAN EXPEDITIONARY FORCE",0.3,0.15,6.0,0.5,"center"
+TEXT=[senussi],"SENUSSI RESISTANCE",0.3,0.15,6.0,0.5,"center"
+
+; ---------- card names ----------
+FONT=Arial,15,B,#FFFFFF
+TEXT=[italian],"Naval Reinforcements|Bersaglieri Column|Cavalry Patrol|Artillery Barrage|Field Telegraph|Aeroplane Recon",0.3,0.55,4.7,1.55,"left","center"
+TEXT=[senussi],"Senussi Recruits|Desert Tracks|Ambush|Camel Raid|Uprising|Arms Smuggling",0.3,0.55,4.7,1.55,"left","center"
+
+; ---------- AP cost badge ----------
+ELLIPSE=[front],4.95,0.3,6.1,1.45,#F5F5F4
+FONT=Arial,20,B,#000000
+TEXT=[front],"2|1|2|2|1|1",4.95,0.3,6.1,1.45,"center","center"
+
+; ---------- effect text ----------
+FONT=Arial,10,T,#000000
+TEXT=[italian],"Land 2 units on empty coastal nodes (the top edge of the board).|One unit force-marches: it may make up to 3 moves this turn, at no AP cost.|A rider relays orders through friendly territory: move one of your units to any held node.|One unit shells every adjacent cell, each attack resolved at +1 power.|The invasion is coordinated by wire: gain +1 AP this turn.|The aeroplane spots the resistance from above: draw 2 cards.",0.5,2.3,5.8,6.4,"left","top"
+TEXT=[senussi],"Muster 2 fighters in empty cells of the interior (the bottom three cell-rows).|The desert has its own roads: move a fighter to any empty cell of the interior.|They strike from the dunes: all your fighters get +2 defense until your next turn.|A fighting band storms a position: one fighter attacks an adjacent node at +2 power.|The people rise: liberate up to 2 held nodes adjacent to your fighters.|Contraband moves across the Egyptian border by night: draw 2 cards.",0.5,2.3,5.8,6.4,"left","top"
+
+; ---------- AP reminder strip ----------
+RECTANGLE=[italian],0,7.5,6.3,7.9,#DBEAFE
+RECTANGLE=[senussi],0,7.5,6.3,7.9,#FED7AA
+FONT=Arial,8,B,#1E3A8A
+TEXT=[italian],"PLAY: costs the AP shown in the badge.",0.3,7.5,6.0,7.9,"center","center"
+FONT=Arial,8,B,#7C2D12
+TEXT=[senussi],"PLAY: costs the AP shown in the badge.",0.3,7.5,6.0,7.9,"center","center"
+
+; ---------- footer ----------
+FONT=Arial,7,T,#78716C
+TEXT=[front],"LIBYA 1912 - THE COAST AND THE INTERIOR",0.3,8.3,6.0,8.7,"center"
+
+; ============================================================
+; CARD BACK (card 37)
+; grid-and-duality motif: the invader's nodes on the lines,
+; the resistance's squares in the spaces between
+; ============================================================
+RECTANGLE=37,0,0,6.3,8.8,#1C1917
+BORDER=RECTANGLE,#B45309,0.1
+RECTANGLE=37,0.4,0.4,5.9,8.4,#292524
+
+; mini grid: 3x3 nodes with lines
+LINE=37,1.9,2.6,4.5,2.6,#A8A29E,0.03
+LINE=37,1.9,4.1,4.5,4.1,#A8A29E,0.03
+LINE=37,2.6,1.9,2.6,4.8,#A8A29E,0.03
+LINE=37,4.1,1.9,4.1,4.8,#A8A29E,0.03
+
+; nodes (Italian blue) on the intersections
+ELLIPSE=37,2.35,2.35,2.85,2.85,#60A5FA
+ELLIPSE=37,3.85,2.35,4.35,2.85,#60A5FA
+ELLIPSE=37,2.35,3.85,2.85,4.35,#60A5FA
+ELLIPSE=37,3.85,3.85,4.35,4.35,#60A5FA
+
+; cells (Senussi orange) in the spaces
+RECTANGLE=37,2.9,2.9,3.8,3.8,#C2410C
+RECTANGLE=37,1.9,1.9,2.6,2.6,#9A3412
+RECTANGLE=37,4.1,4.1,4.8,4.8,#9A3412
+
+; title
+FONT=Arial,18,B,#F5F5F4
+TEXT=37,"LIBYA 1912",0.5,5.0,5.8,5.8,"center","center"
+FONT=Arial,10,T,#D6D3D1
+TEXT=37,"The Coast and the Interior",0.5,5.8,5.8,6.3,"center","center"
+
+; ============================================================
+; PREVIEW
+; ============================================================
+DISPLAY="libya1912_preview.png"
