@@ -19,10 +19,10 @@ It is 1912. Italian expeditionary forces have landed on the Libyan coast and pus
 
 ## 2. Components
 
-- A 7×7 grid of nodes (49 nodes, 36 cells). The top edge is the **Mediterranean coast**; the bottom three cell-rows are the **interior**.
+- A 7×7 grid of nodes (49 nodes, 36 cells). The top edge is the **Mediterranean coast**; the bottom three cell-rows are the **interior**. Flanking the board on the left and right are two off-board spaces: **TUNISIA** and **EGYPT**.
 - Italian units (blue tokens, start with 5) — the landing force.
-- Senussi fighters (orange tokens, start with 6).
-- Italian deck (18 cards) and Senussi deck (18 cards).
+- Senussi fighters (orange tokens, start with 6), plus a small reserve pool for border recruits.
+- Italian deck (21 cards) and Senussi deck (21 cards).
 - Action point (AP) markers, one d6 per side (or shared), small markers for held nodes.
 
 ### Setup
@@ -41,6 +41,7 @@ On your turn you receive **3 AP** and **draw 1 card** (hand limit 5; excess draw
 | Attack | 1 AP | Attack an enemy in an adjacent space (see §5). |
 | Liberate (Senussi only) | 1 AP | Remove the *held* marker from an adjacent, unoccupied held node. |
 | Deploy | 2 AP | Place a new unit in your home zone (coastal node / interior cell). |
+| Reorganize (once per turn) | free | Discard 1 card from your hand and draw 1 card. |
 | Play card | Card cost | See §6. |
 
 **End of round:** after the Senussi player's turn, the round counter advances. After the Senussi player's turn of round 12, the war ends.
@@ -75,9 +76,23 @@ Roll one die for each side and add it to that side's power:
 - Tie: stalemate, nothing is destroyed.
 - The attacker does **not** advance after a victory; it only clears the space.
 
+## 5b. The Borders: Tunisia and Egypt
+
+The spaces to the left and right of the board are the French colony of **TUNISIA** and British-ruled **EGYPT**. Historically, recruits, arms and supplies reached the Senussi across these frontiers. In game terms, an open border is a steady drip of foreign support.
+
+- **Opening a border:** a border is **open** unless the Italian player *closes* it.
+- **Closing a border:** Italy closes a border by holding a **majority of the nodes on that edge** — at least 4 of the 7 nodes running down the left edge (Tunisia) or the right edge (Egypt). A closed border can reopen if Italian holds drop below 4; check at the moment the reinforcement is due.
+- **The grant:** at the start of each Senussi turn, for **each open border**, the Senussi player may place **1 free fighter** (no AP cost, no card needed) in any empty cell of the outermost cell-column touching that border (column A for Tunisia, column F for Egypt). If no cell in that column is empty, the reinforcement is lost.
+
+### Design note
+
+The borders give the Senussi a slow strategic metronome (up to +2 fighters per round) that Italy can only silence by garrisoning the flanks — nodes that contribute to the victory count but sit far from the main push inland. Italy faces the historical dilemma: secure the frontier, or race for the interior before the resistance outnumbers you. The **Arms Smuggling** card is the fast, unreliable version of what the borders do slowly.
+
 ## 6. The Cards
 
 Draw 1 per turn (hand limit 5). Playing a card costs its AP value.
+
+**Reorganize:** once per turn, as a free action, you may discard 1 card from your hand and draw 1 card. Use it to cycle a dead card into your deck's rhythm — but remember the card you drew may be just as dead, and your opponent sees the discard.
 
 ### Italian deck (3 copies each)
 
@@ -89,6 +104,7 @@ Draw 1 per turn (hand limit 5). Playing a card costs its AP value.
 | Artillery Barrage | 2 | One unit shells every adjacent cell at +1 power. |
 | Field Telegraph | 1 | Coordinated orders: gain +1 AP this turn. |
 | Aeroplane Recon | 1 | The first military aviation in history: draw 2 cards. |
+| Naval Blockade | 1 | Intercept a smuggler: the Senussi player discards a card at random. |
 
 ### Senussi deck (3 copies each)
 
@@ -100,6 +116,7 @@ Draw 1 per turn (hand limit 5). Playing a card costs its AP value.
 | Camel Raid | 1 | A fighter strikes an adjacent node at +2 power. |
 | Uprising | 2 | Liberate up to 2 held nodes adjacent to your fighters. |
 | Arms Smuggling | 1 | Contraband across the Egyptian border: draw 2 cards. |
+| Raid on the Depot | 1 | A column hits the supply lines: the Italian player discards a card at random. |
 
 ### Design note
 
@@ -112,12 +129,12 @@ Both decks mirror each other (deploy, mobility, combat spike, economy), but each
 
 ## 8. Strategy Sketches
 
-- **Italian:** spread rather than blob. A unit at a crossroads watches 4 cells; a dense beachhead wastes coverage. Use Cavalry Patrol to hop held nodes and skip dangerous corridors. Watch the clock: you must average ~2 new occupations per turn, and the historical strategy of holding only the coast loses the game.
-- **Senussi:** you don't need to win fights, you need to *tax* actions. Contest key junctions so occupations never form, keep a liberate threat on old markers, and spend Ambush before a big push. Trading a fighter for a turn of delay is usually good — you only need the war to outlast the invader's patience.
+- **Italian:** spread rather than blob. A unit at a crossroads watches 4 cells; a dense beachhead wastes coverage. Use Cavalry Patrol to hop held nodes and skip dangerous corridors. Watch the clock: you must average ~2 new occupations per turn, and the historical strategy of holding only the coast loses the game. Decide early whether to garrison the Tunisian and Egyptian borders (4 held nodes each silences a border, and those nodes count toward victory) or to race the interior before foreign support compounds.
+- **Senussi:** you don't need to win fights, you need to *tax* actions. Contest key junctions so occupations never form, keep a liberate threat on old markers, and spend Ambush before a big push. Trading a fighter for a turn of delay is usually good — you only need the war to outlast the invader's patience. The borders are your strategic reserve: if Italy ignores the flanks, your free fighters compound every round; if Italy garrisons them, those are units not conquering the interior. Either way you profit.
 
 ## 9. Physical Edition Notes
 
-To build this as a physical board game: a 7×7 point grid (coast along one edge), blue beads for Italian units on the intersections, orange go stones for Senussi fighters on the squares, two d6 dice, two 18-card decks, and small markers for held nodes. Everything needed is in this rulebook.
+To build this as a physical board game: a 7×7 point grid (coast along one edge, TUNISIA and EGYPT printed as narrow off-board strips flanking the left and right edges), blue beads for Italian units on the intersections, orange go stones for Senussi fighters on the squares, two d6 dice, two 21-card decks, and small markers for held nodes. Everything needed is in this rulebook.
 
 ## 10. Variants
 
