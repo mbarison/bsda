@@ -2,32 +2,34 @@
 
 A 2-player strategic game
 
-**Players:** 2 · **Time:** ~45 minutes · **Ages:** 12+ · **Theme:** abstract strategy
+**Players:** 2 · **Time:** ~45 minutes · **Ages:** 12+ · **Theme:** the Italo-Turkish War, 1911–1912
 
-A classical duel of topology: one player owns the **lines** of the grid, the other owns the **spaces between them**.
+A duel of topology, dressed in history: one player owns the **lines** of the grid, the other owns the **spaces between them**. The invader holds the coast and the roads; the resistance holds the desert.
 
 ---
 
 ## 1. Overview
 
-- The **Imperial player** commands units that live on the grid's **nodes** (intersections) and move along **grid lines**.
-- The **Insurgent player** commands fighters that live in the **cells** (the squares between the lines) and move through the spaces.
-- **Imperial goal:** secure a majority of nodes (25 of 49 on the 7×7 board).
-- **Insurgent goal:** prevent that until the end of round 12.
+It is 1912. Italian expeditionary forces have landed on the Libyan coast and push inland along the lines of communication. The Senussi order and Ottoman loyalists resist from the interior, controlling the spaces between the roads.
+
+- The **Italian player** commands units that live on the grid's **nodes** (towns, wells, crossroads) and move along **grid lines** (roads and tracks).
+- The **Senussi player** commands fighters that live in the **cells** (the desert between the roads) and move through the spaces.
+- **Italian goal:** occupy a majority of the country — 25 of 49 nodes.
+- **Senussi goal:** prevent that until the end of round 12. Time, as always, is on the resistance's side.
 
 ## 2. Components
 
-- A 7×7 grid of nodes (49 nodes, 36 cells).
-- Imperial units (blue tokens, start with 5).
-- Insurgent fighters (orange tokens, start with 6).
-- Imperial deck (18 cards) and Insurgent deck (18 cards).
-- Action point (AP) markers.
+- A 7×7 grid of nodes (49 nodes, 36 cells). The top edge is the **Mediterranean coast**; the bottom three cell-rows are the **interior**.
+- Italian units (blue tokens, start with 5) — the landing force.
+- Senussi fighters (orange tokens, start with 6).
+- Italian deck (18 cards) and Senussi deck (18 cards).
+- Action point (AP) markers, one d6 per side (or shared), small markers for held nodes.
 
 ### Setup
 
-- Imperial units start on the 5 central nodes of the **top edge**. Those 5 nodes begin **held**.
-- Insurgent fighters start in 6 cells of the **south zone** (the bottom three rows of cells).
-- Each player draws 3 cards. The Imperial player takes the first turn of round 1.
+- Italian units start on the 5 central coastal nodes, representing the landing zone. Those 5 nodes begin **held**.
+- Senussi fighters start in 6 cells of the interior.
+- Each player draws 3 cards. The Italian player takes the first turn of round 1.
 
 ## 3. Turn Structure
 
@@ -37,33 +39,33 @@ On your turn you receive **3 AP** and **draw 1 card** (hand limit 5; excess draw
 |---|---|---|
 | Move | 1 AP | Move one of your units one step along its movement space (see §4). |
 | Attack | 1 AP | Attack an enemy in an adjacent space (see §5). |
-| Liberate (Insurgent only) | 1 AP | Remove the *held* marker from an adjacent, unoccupied held node. |
-| Deploy | 2 AP | Place a new unit in your home zone (top edge node / south-zone cell). |
+| Liberate (Senussi only) | 1 AP | Remove the *held* marker from an adjacent, unoccupied held node. |
+| Deploy | 2 AP | Place a new unit in your home zone (coastal node / interior cell). |
 | Play card | Card cost | See §6. |
 
-**End of round:** after the Insurgent player's turn, the round counter advances. After the Insurgent player's turn of round 12, the game ends.
+**End of round:** after the Senussi player's turn, the round counter advances. After the Senussi player's turn of round 12, the war ends.
 
 ## 4. Movement
 
-- **Imperial units** move from a node to an **orthogonally adjacent node** (one grid line per step). They may never enter a cell or cross it diagonally.
-- **Insurgent fighters** move from a cell to an **orthogonally adjacent cell** (sharing an edge). They may never sit on a node or a line.
+- **Italian units** move from a node to an **orthogonally adjacent node** (one road segment per step). They may never leave the lines.
+- **Senussi fighters** move from a cell to an **orthogonally adjacent cell** (sharing an edge). They may never sit on a node or a line — the roads belong to the invader.
 
-## 5. Control & Combat
+## 5. Occupation & Combat
 
 ### Node control (the core loop)
 
-- A node is **contested** if any insurgent fighter occupies one of the (up to 4) cells touching it.
-- Whenever an imperial unit stands on an **uncontested** node, that node immediately becomes **held** (indigo marker).
-- Held markers **persist** even if the unit leaves. The board remembers.
-- A held marker is removed only by: a successful insurgent attack on a unit on that node, or the **Liberate** action against an unoccupied held node.
-- An insurgent standing adjacent to a held node therefore does nothing by itself: contesting prevents *new* holds, but removing an old hold costs an action.
+- A node is **contested** if any Senussi fighter occupies one of the (up to 4) cells touching it: the desert presses on the crossroads.
+- Whenever an Italian unit stands on an **uncontested** node, that node immediately becomes **held** (occupation marker).
+- Held markers **persist** even if the unit marches on. Garrisons and forts remember.
+- A held marker is removed only by: a successful Senussi attack on a unit on that node, or the **Liberate** action against an unoccupied held node.
+- A fighter standing adjacent to a held node therefore does nothing by itself: contesting prevents *new* occupations, but erasing an old one costs an action.
 
 ### Combat
 
 An attack costs 1 AP and can target any enemy in an adjacent space:
 
-- Imperial unit → any fighter in a cell touching its node.
-- Insurgent fighter → any unit on a node touching its cell.
+- Italian unit → any fighter in a cell touching its node.
+- Senussi fighter → any unit on a node touching its cell.
 
 Roll one die for each side and add it to that side's power:
 
@@ -71,55 +73,55 @@ Roll one die for each side and add it to that side's power:
 
 - Higher total destroys the enemy unit.
 - Tie: stalemate, nothing is destroyed.
-- If a defender is destroyed on its own space, the attacker does **not** advance; it only clears the space.
+- The attacker does **not** advance after a victory; it only clears the space.
 
 ## 6. The Cards
 
 Draw 1 per turn (hand limit 5). Playing a card costs its AP value.
 
-### Imperial deck (3 copies each)
+### Italian deck (3 copies each)
 
 | Card | Cost | Effect |
 |---|---|---|
-| Reinforcements | 2 | Deploy 2 units on empty top-edge nodes. |
-| Armored Column | 1 | One unit gets up to 3 free moves this turn. |
-| Airlift | 2 | Relocate a unit to any held node. |
-| Sweep | 2 | One unit attacks **every** adjacent cell at +1 power. |
-| Propaganda | 1 | Gain +1 AP this turn. |
-| Intel | 1 | Draw 2 cards. |
+| Naval Reinforcements | 2 | Land 2 units on empty coastal nodes. |
+| Bersaglieri Column | 1 | One unit force-marches: up to 3 free moves this turn. |
+| Cavalry Patrol | 2 | A rider relays orders along held routes: move a unit to any held node. |
+| Artillery Barrage | 2 | One unit shells every adjacent cell at +1 power. |
+| Field Telegraph | 1 | Coordinated orders: gain +1 AP this turn. |
+| Aeroplane Recon | 1 | The first military aviation in history: draw 2 cards. |
 
-### Insurgent deck (3 copies each)
+### Senussi deck (3 copies each)
 
 | Card | Cost | Effect |
 |---|---|---|
-| Recruits | 2 | Deploy 2 fighters in empty south-zone cells. |
-| Tunnel Network | 1 | Move a fighter to any empty south-zone cell. |
+| Senussi Recruits | 2 | Muster 2 fighters in empty interior cells. |
+| Desert Tracks | 1 | Move a fighter to any empty interior cell — the desert has its own roads. |
 | Ambush | 1 | All your fighters get +2 defense until your next turn. |
-| IED | 1 | A fighter attacks an adjacent node at +2 power. |
+| Camel Raid | 1 | A fighter strikes an adjacent node at +2 power. |
 | Uprising | 2 | Liberate up to 2 held nodes adjacent to your fighters. |
-| Smuggle | 1 | Draw 2 cards. |
+| Arms Smuggling | 1 | Contraband across the Egyptian border: draw 2 cards. |
 
 ### Design note
 
-Both decks mirror each other (deploy, mobility, combat spike, economy), but each side's version exploits its own topology: the Empire projects force along lines and pins cells from corners; the Resistance exploits the dual graph, appearing where the lines are not.
+Both decks mirror each other (deploy, mobility, combat spike, economy), but each exploits its own topology: the invader projects force along lines and pins cells from corners; the resistance exploits the dual graph, appearing where the lines are not. The flavor is 1912: no airlifts, no armor — just naval landings, marching columns, cavalry, telegraph, the first fragile aeroplanes, and the desert's own tracks.
 
 ## 7. Winning
 
-- **Imperial victory (immediate):** 25 or more nodes are held at any moment.
-- **Insurgent victory:** the round counter passes 12 without Imperial victory. Time is on their side.
+- **Italian victory (immediate):** 25 or more nodes are held at any moment.
+- **Senussi victory:** the war reaches the end of round 12 without Italian victory. Historically, Italy occupied the coast but never subdued the interior — the game lets both sides rewrite that.
 
 ## 8. Strategy Sketches
 
-- **Imperial:** spread rather than blob. A unit at a crossroads contests 4 cells; a dense cluster wastes coverage. Use Airlift to hop held nodes and skip dangerous corridors. Watch the clock: you must average ~2 new holds per turn.
-- **Insurgent:** you don't need to win fights, you need to *tax* actions. Contest key junctions so holds never form, keep a liberate threat on old markers, and spend Ambush before a big imperial push. Trading a fighter for a turn of delay is usually good.
+- **Italian:** spread rather than blob. A unit at a crossroads watches 4 cells; a dense beachhead wastes coverage. Use Cavalry Patrol to hop held nodes and skip dangerous corridors. Watch the clock: you must average ~2 new occupations per turn, and the historical strategy of holding only the coast loses the game.
+- **Senussi:** you don't need to win fights, you need to *tax* actions. Contest key junctions so occupations never form, keep a liberate threat on old markers, and spend Ambush before a big push. Trading a fighter for a turn of delay is usually good — you only need the war to outlast the invader's patience.
 
 ## 9. Physical Edition Notes
 
-To build this as a physical board game: use a go-board-like 7×7 point grid, glass beads for imperial units on the intersections, and flat discs (go stones) for insurgents on the squares; a pair of d6 dice, two 18-card decks, and a handful of small indigo markers for held nodes. Everything needed is in this rulebook.
+To build this as a physical board game: a 7×7 point grid (coast along one edge), blue beads for Italian units on the intersections, orange go stones for Senussi fighters on the squares, two d6 dice, two 18-card decks, and small markers for held nodes. Everything needed is in this rulebook.
 
 ## 10. Variants
 
-- **Short game:** 9 rounds, majority still 25.
+- **Short war:** 9 rounds, majority still 25.
 - **Blitz:** 4 AP per turn.
-- **Tension deck:** shuffle both decks together; on your turn draw from the common deck and discard cards of the wrong color (dead draws). Adds tempo luck.
-- **Fatigue:** cards cost 1 extra AP after round 6.
+- **Ottoman officers:** shuffle both decks together; on your turn draw from the common deck and discard cards of the wrong color (dead draws). Adds tempo luck.
+- **Attrition:** cards cost 1 extra AP after round 6 — the war drains both treasuries.
